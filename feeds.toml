@@ -1,6 +1,0 @@
-[litva]
-title = "Литовская Православная Церковь"
-url = "https://www.orthodoxy.lt/novosti"
-entrySelector = ".feed-row > article"
-titleSelector = "h3"
-linkSelector = ".ac-imgwrap"
