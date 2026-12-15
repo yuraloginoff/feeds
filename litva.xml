@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.orthodoxy.lt/novosti</id>
     <title>Литовская Православная Церковь</title>
-    <updated>2026-12-14T17:28:57.906Z</updated>
+    <updated>2026-12-15T11:18:59.377Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.orthodoxy.lt/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Приходские собрания храмов Литовской Православной Церкви]]></title>
+        <id>https://www.orthodoxy.lt/novosti/prixodskie-sobraniia-xramov-litovskoi-pravoslavnoi-cerkvi</id>
+        <link href="https://www.orthodoxy.lt/novosti/prixodskie-sobraniia-xramov-litovskoi-pravoslavnoi-cerkvi"/>
+        <updated>2026-12-15T11:18:58.836Z</updated>
+        <content type="html"><![CDATA[В приходах Литовской Православной Церкви в эти дни проходят приходские собрания, являющиеся этапом подготовки к ежегодному общему собранию ЛПЦ, которое состоится в конце декабря в Вильнюсе, в Свято-Духовом монастыре.]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Престольный праздник в Знаменском храме Вильнюса]]></title>
         <id>https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-znamenskom-xrame-vilniusa</id>
@@ -91,12 +98,5 @@
       <h3 class="ac-title" style="font-family:var(--font-title);font-weight:var(--weight-medium);font-size:var(--text-lg);line-height:var(--leading-snug);color:var(--text-strong);margin:0;transition:color var(--duration-normal) var(--ease-standard)">Престольный праздник в Введено-Пантелеимоновском храме</h3>
     </a>
       </div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Праздник Введения во храм Богородицы в Свято-Духовом монастыре]]></title>
-        <id>https://www.orthodoxy.lt/novosti/prazdnik-vvedeniia-vo-xram-bogorodici-v-sviato-duxovom-monastire</id>
-        <link href="https://www.orthodoxy.lt/novosti/prazdnik-vvedeniia-vo-xram-bogorodici-v-sviato-duxovom-monastire"/>
-        <updated>2026-12-14T15:54:35.528Z</updated>
-        <content type="html"><![CDATA[В пятницу, 4 декабря 2026 года, в праздник Введения во храм Пресвятой Владычицы нашей Богородицы, в Свято-Духовом монастыре города Вильнюса Божественную литургию возглавил епископ Тракайский Амвросий.]]></content>
     </entry>
 </feed>
