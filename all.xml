@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://yuraloginoff.github.io/feeds/all.xml</id>
     <title>Combined feed</title>
-    <updated>2026-12-15T11:18:59.458Z</updated>
+    <updated>2026-12-16T05:50:09.978Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
+    <entry>
+        <title type="html"><![CDATA[Новый диакон в Романовском храме (Литовская Православная Церковь)]]></title>
+        <id>https://www.orthodoxy.lt/novosti/novii-diakon-v-romanovskom-xrame</id>
+        <link href="https://www.orthodoxy.lt/novosti/novii-diakon-v-romanovskom-xrame"/>
+        <updated>2026-12-16T05:50:09.561Z</updated>
+        <content type="html"><![CDATA[13 декабря, в воскресенье, в Константино-Михайловском (Романовском) храме города Вильнюса митрополит Виленский и Литовский Иннокентий совершил хиротонию во диакона чтеца Михаила Молочко.]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Приходские собрания храмов Литовской Православной Церкви (Литовская Православная Церковь)]]></title>
         <id>https://www.orthodoxy.lt/novosti/prixodskie-sobraniia-xramov-litovskoi-pravoslavnoi-cerkvi</id>
@@ -80,22 +87,5 @@
         <link href="https://www.orthodoxy.lt/novosti/vishli-pravoslavnie-kalendari-na-2027-god"/>
         <updated>2026-12-14T15:54:35.527Z</updated>
         <content type="html"><![CDATA[Издательский отдел Литовской Православной Церкви представляет два новых юбилейных календаря на 2027 год.]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Престольный праздник в Введено-Пантелеимоновском храме (Литовская Православная Церковь)]]></title>
-        <id>https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-vvedeno-panteleimonovskom-xrame</id>
-        <link href="https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-vvedeno-panteleimonovskom-xrame"/>
-        <updated>2026-12-14T15:54:35.528Z</updated>
-        <content type="html"><![CDATA[<a href="/novosti/prestolnii-prazdnik-v-vvedeno-panteleimonovskom-xrame" aria-hidden="true" tabindex="-1" class="ac-imgwrap" style="display:block;overflow:hidden;border-radius:var(--radius-md);background:var(--surface-muted);aspect-ratio:4 / 3;flex:0 0 38%">
-      <img class="ac-img" src="https://01a1494b-2787-7183-8b9d-1ba4c64da00f.ganflow-cdn.net/2026/12/4df26u/img-2592-58dbd0dc9237.jpeg?preset=card" srcset="https://01a1494b-2787-7183-8b9d-1ba4c64da00f.ganflow-cdn.net/2026/12/4df26u/img-2592-58dbd0dc9237.jpeg?preset=small 400w, https://01a1494b-2787-7183-8b9d-1ba4c64da00f.ganflow-cdn.net/2026/12/4df26u/img-2592-58dbd0dc9237.jpeg?preset=medium 800w, https://01a1494b-2787-7183-8b9d-1ba4c64da00f.ganflow-cdn.net/2026/12/4df26u/img-2592-58dbd0dc9237.jpeg?preset=large 1200w, https://01a1494b-2787-7183-8b9d-1ba4c64da00f.ganflow-cdn.net/2026/12/4df26u/img-2592-58dbd0dc9237.jpeg?preset=full 1920w" sizes="(min-width: 1200px) 33vw, (min-width: 720px) 50vw, 100vw" data-natural="2400x1800" width="400" height="250" alt="Престольный праздник в Введено-Пантелеимоновском храме" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:center top;transform:scale(1);transition:transform var(--duration-image) var(--ease-out)">
-    </a>
-    <div style="flex:1;min-width:0">
-    <div style="display:flex;align-items:baseline;justify-content:space-between;gap:var(--space-4);margin-bottom:var(--space-2)">
-      <span style="display:inline-block;font-family:var(--font-body);font-size:var(--text-xs);font-weight:var(--weight-bold);letter-spacing:var(--tracking-wider);text-transform:uppercase;color:var(--color-accent)">Служение митрополита Иннокентия</span>              <time style="margin-left:auto;font-size:var(--text-xs);color:var(--text-caption);white-space:nowrap;font-family:var(--font-body)">4 декабря 2026</time>
-          </div>
-    <a href="/novosti/prestolnii-prazdnik-v-vvedeno-panteleimonovskom-xrame" style="text-decoration:none">
-      <h3 class="ac-title" style="font-family:var(--font-title);font-weight:var(--weight-medium);font-size:var(--text-lg);line-height:var(--leading-snug);color:var(--text-strong);margin:0;transition:color var(--duration-normal) var(--ease-standard)">Престольный праздник в Введено-Пантелеимоновском храме</h3>
-    </a>
-      </div>]]></content>
     </entry>
 </feed>
