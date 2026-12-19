@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.orthodoxy.lt/novosti</id>
     <title>Литовская Православная Церковь</title>
-    <updated>2026-12-19T07:41:29.992Z</updated>
+    <updated>2026-12-19T13:59:17.289Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.orthodoxy.lt/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Престольный праздник в Покрово-Никольском храме]]></title>
+        <id>https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-pokrovo-nikolskom-xrame</id>
+        <link href="https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-pokrovo-nikolskom-xrame"/>
+        <updated>2026-12-19T13:59:16.698Z</updated>
+        <content type="html"><![CDATA[19 декабря 2026 года, в день памяти святителя Николая, архиепископа Мирликийского, чудотворца, митрополит Виленский и Литовский Иннокентий возглавил Божественную литургию престольного праздника в Покрово-Никольском храме…]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Социальное служение в Вильнюсе, Висагинасе и Рокишкисе]]></title>
         <id>https://www.orthodoxy.lt/novosti/socialnoe-sluzenie-v-vilniuse-visaginase-i-rokishkise</id>
@@ -81,12 +88,5 @@
         <link href="https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-aleksandro-nevskom-xrame-marie-magdalininskogo-monastiria"/>
         <updated>2026-12-14T15:54:35.523Z</updated>
         <content type="html"><![CDATA[В воскресенье, 6 декабря, в Неделю 27-ю по Пятидесятнице, в день памяти святого благоверного великого князя Александра Невского, митрополит Виленский и Литовский Иннокентий возглавил Божественную литургию престольного…]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Встреча с волонтёрами Шяуляйской тюрьмы]]></title>
-        <id>https://www.orthodoxy.lt/novosti/vstrecha-s-volonterami-shiauliaiskoi-tiurmi</id>
-        <link href="https://www.orthodoxy.lt/novosti/vstrecha-s-volonterami-shiauliaiskoi-tiurmi"/>
-        <updated>2026-12-14T15:54:35.524Z</updated>
-        <content type="html"><![CDATA[4 декабря по приглашению администрации Шяуляйской тюрьмы состоялась встреча с волонтерами, принимавшими участие в добровольческой деятельности при учреждении.]]></content>
     </entry>
 </feed>
