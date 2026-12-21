@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://yuraloginoff.github.io/feeds/all.xml</id>
     <title>Combined feed</title>
-    <updated>2026-12-21T08:44:52.874Z</updated>
+    <updated>2026-12-21T18:48:49.196Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
+    <entry>
+        <title type="html"><![CDATA[Пастырское совещание Литовской Православной Церкви (Литовская Православная Церковь)]]></title>
+        <id>https://www.orthodoxy.lt/novosti/pastirskoe-soveshhanie-litovskoi-pravoslavnoi-cerkvi</id>
+        <link href="https://www.orthodoxy.lt/novosti/pastirskoe-soveshhanie-litovskoi-pravoslavnoi-cerkvi"/>
+        <updated>2026-12-21T18:48:48.743Z</updated>
+        <content type="html"><![CDATA[21 декабря в Свято-Духовом монастыре Вильнюса состоялось ежегодное Пастырское совещание духовенства Литовской Православной Церкви под председательством правящего архиерея — митрополита Виленского и Литовского Иннокентия.]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Престольный праздник в Никольском храме деревни Гегабраста (Литовская Православная Церковь)]]></title>
+        <id>https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-nikolskom-xrame-derevni-gegabrasta</id>
+        <link href="https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-nikolskom-xrame-derevni-gegabrasta"/>
+        <updated>2026-12-21T18:48:48.743Z</updated>
+        <content type="html"><![CDATA[19 декабря, в день памяти святителя Николая Мирликийского, в Никольском храме деревни Гегабраста состоялась праздничная Божественная литургия, которую совершил настоятель храма иерей Алексий Шальчунас.]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Престольный праздник в Никольском храме Вильнюса (Литовская Православная Церковь)]]></title>
         <id>https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-nikolskom-xrame-vilniusa</id>
@@ -73,19 +87,5 @@
         <link href="https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-prechistenskom-sobore"/>
         <updated>2026-12-14T15:54:35.518Z</updated>
         <content type="html"><![CDATA[10 декабря, в день празднования в честь Знаменской иконы Божией Матери, митрополит Виленский и Литовский Иннокентий совершил Божественную литургию в Пречистенском кафедральном соборе города Вильнюса.]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Дела милосердия Сестричества: 8 и 10 декабря (Литовская Православная Церковь)]]></title>
-        <id>https://www.orthodoxy.lt/novosti/sestrichestvo-prp-xaritini-litovskoi-dela-miloserdiia-2</id>
-        <link href="https://www.orthodoxy.lt/novosti/sestrichestvo-prp-xaritini-litovskoi-dela-miloserdiia-2"/>
-        <updated>2026-12-14T15:54:35.519Z</updated>
-        <content type="html"><![CDATA[В четверг, 10 декабря 2026 года, иеромонах Тихон (Фокин) совместно с сестрой милосердия сестричества прп. Харитины Литовской Верой Арлаускене посетили психоневрологический пансионат в Прудишкес.]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Сестричество прп. Харитины Литовской: дела милосердия (Литовская Православная Церковь)]]></title>
-        <id>https://www.orthodoxy.lt/novosti/sestrichestvo-prp-xaritini-litovskoi-dela-miloserdiia</id>
-        <link href="https://www.orthodoxy.lt/novosti/sestrichestvo-prp-xaritini-litovskoi-dela-miloserdiia"/>
-        <updated>2026-12-14T15:54:35.521Z</updated>
-        <content type="html"><![CDATA[В воскресенье, 6 декабря, в Пречистенском кафедральном соборе иеромонах Тихон Фокин совершил молебен на всякое доброе дело для сестер милосердия сестричества преподобной Харитины Литовской.]]></content>
     </entry>
 </feed>
