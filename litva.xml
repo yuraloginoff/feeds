@@ -2,22 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.orthodoxy.lt/novosti</id>
     <title>Литовская Православная Церковь</title>
-    <updated>2026-12-21T18:48:49.187Z</updated>
+    <updated>2026-12-22T01:16:54.061Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.orthodoxy.lt/favicon.ico</icon>
-    <entry>
-        <title type="html"><![CDATA[Пастырское совещание Литовской Православной Церкви]]></title>
-        <id>https://www.orthodoxy.lt/novosti/pastirskoe-soveshhanie-litovskoi-pravoslavnoi-cerkvi</id>
-        <link href="https://www.orthodoxy.lt/novosti/pastirskoe-soveshhanie-litovskoi-pravoslavnoi-cerkvi"/>
-        <updated>2026-12-21T18:48:48.743Z</updated>
-        <content type="html"><![CDATA[21 декабря в Свято-Духовом монастыре Вильнюса состоялось ежегодное Пастырское совещание духовенства Литовской Православной Церкви под председательством правящего архиерея — митрополита Виленского и Литовского Иннокентия.]]></content>
-    </entry>
     <entry>
         <title type="html"><![CDATA[Престольный праздник в Никольском храме деревни Гегабраста]]></title>
         <id>https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-nikolskom-xrame-derevni-gegabrasta</id>
         <link href="https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-nikolskom-xrame-derevni-gegabrasta"/>
         <updated>2026-12-21T18:48:48.743Z</updated>
         <content type="html"><![CDATA[19 декабря, в день памяти святителя Николая Мирликийского, в Никольском храме деревни Гегабраста состоялась праздничная Божественная литургия, которую совершил настоятель храма иерей Алексий Шальчунас.]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Архиерейское богослужение в Клайпеде]]></title>
+        <id>https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-klaipede</id>
+        <link href="https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-klaipede"/>
+        <updated>2026-12-22T01:16:53.592Z</updated>
+        <content type="html"><![CDATA[20 декабря, в Неделю 29-ю по Пятидесятнице, день памяти святителя Амвросия, епископа Медиоланского, митрополит Виленский и Литовский Иннокентий совершил Божественную литургию в храме Всех русских святых города Клайпеды.]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Престольный праздник в Никольском храме Вильнюса]]></title>
