@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.orthodoxy.lt/novosti</id>
     <title>Литовская Православная Церковь</title>
-    <updated>2026-12-22T08:41:44.444Z</updated>
+    <updated>2026-12-22T16:36:51.631Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.orthodoxy.lt/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Соборная Литургия в Свято-Духовом монастыре]]></title>
+        <id>https://www.orthodoxy.lt/novosti/sobornaia-liturgiia-v-sviato-duxovom-monastire</id>
+        <link href="https://www.orthodoxy.lt/novosti/sobornaia-liturgiia-v-sviato-duxovom-monastire"/>
+        <updated>2026-12-22T16:36:50.803Z</updated>
+        <content type="html"><![CDATA[22 декабря, в день празднования зачатия праведной Анной Пресвятой Богородицы, в Свято-Духовом монастыре города Вильнюса была совершена соборная Божественная литургия.]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Пастырское совещание Литовской Православной Церкви]]></title>
+        <id>https://www.orthodoxy.lt/novosti/pastirskoe-soveshhanie-litovskoi-pravoslavnoi-cerkvi</id>
+        <link href="https://www.orthodoxy.lt/novosti/pastirskoe-soveshhanie-litovskoi-pravoslavnoi-cerkvi"/>
+        <updated>2026-12-22T16:36:50.805Z</updated>
+        <content type="html"><![CDATA[21 декабря в Свято-Духовом монастыре Вильнюса состоялось ежегодное Пастырское совещание духовенства Литовской Православной Церкви под председательством правящего архиерея — митрополита Виленского и Литовского Иннокентия.]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Престольный праздник в Никольском храме деревни Гегабраста]]></title>
         <id>https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-nikolskom-xrame-derevni-gegabrasta</id>
@@ -74,19 +88,5 @@
         <link href="https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-i-diakonskaia-xirotoniia-v-romanovskom-xrame"/>
         <updated>2026-12-20T13:10:03.730Z</updated>
         <content type="html"><![CDATA[В воскресенье, 13 декабря, в Неделю 28-ю по Пятидесятнице, в день памяти святого апостола Андрея Первозванного, митрополит Виленский и Литовский Иннокентий возглавил Божественную литургию в Константино-Михайловском…]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Престольный праздник в Знаменском храме Вильнюса]]></title>
-        <id>https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-znamenskom-xrame-vilniusa</id>
-        <link href="https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-znamenskom-xrame-vilniusa"/>
-        <updated>2026-12-14T15:54:35.518Z</updated>
-        <content type="html"><![CDATA[10 декабря, в день празднования иконы Божией Матери «Знамение», епископ Тракайский Амвросий совершил Божественную литургию престольного праздника в Знаменском храме города Вильнюса.]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Архиерейское богослужение в Пречистенском соборе]]></title>
-        <id>https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-prechistenskom-sobore</id>
-        <link href="https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-prechistenskom-sobore"/>
-        <updated>2026-12-14T15:54:35.518Z</updated>
-        <content type="html"><![CDATA[10 декабря, в день празднования в честь Знаменской иконы Божией Матери, митрополит Виленский и Литовский Иннокентий совершил Божественную литургию в Пречистенском кафедральном соборе города Вильнюса.]]></content>
     </entry>
 </feed>
