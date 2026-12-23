@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.orthodoxy.lt/novosti</id>
     <title>Литовская Православная Церковь</title>
-    <updated>2026-12-23T17:10:07.499Z</updated>
+    <updated>2026-12-23T22:46:26.271Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.orthodoxy.lt/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Архиерейское богослужение в Марие-Магдалининском монастыре]]></title>
+        <id>https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-marie-magdalininskom-monastire-2</id>
+        <link href="https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-marie-magdalininskom-monastire-2"/>
+        <updated>2026-12-23T22:46:25.644Z</updated>
+        <content type="html"><![CDATA[23 декабря, в день памяти святителя Иоасафа Белгородского, митрополит Виленский и Литовский Иннокентий совершил Божественную литургию в женском Марие-Магдалининском монастыре города Вильнюса.]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Соборная Литургия в Свято-Духовом монастыре]]></title>
         <id>https://www.orthodoxy.lt/novosti/sobornaia-liturgiia-v-sviato-duxovom-monastire</id>
@@ -81,12 +88,5 @@
         <link href="https://www.orthodoxy.lt/novosti/prixodskie-sobraniia-xramov-litovskoi-pravoslavnoi-cerkvi"/>
         <updated>2026-12-15T11:18:58.836Z</updated>
         <content type="html"><![CDATA[В приходах Литовской Православной Церкви в эти дни проходят приходские собрания, являющиеся этапом подготовки к ежегодному общему собранию ЛПЦ, которое состоится в конце декабря в Вильнюсе, в Свято-Духовом монастыре.]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Архиерейское богослужение и диаконская хиротония в Романовском храме]]></title>
-        <id>https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-i-diakonskaia-xirotoniia-v-romanovskom-xrame</id>
-        <link href="https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-i-diakonskaia-xirotoniia-v-romanovskom-xrame"/>
-        <updated>2026-12-20T13:10:03.730Z</updated>
-        <content type="html"><![CDATA[В воскресенье, 13 декабря, в Неделю 28-ю по Пятидесятнице, в день памяти святого апостола Андрея Первозванного, митрополит Виленский и Литовский Иннокентий возглавил Божественную литургию в Константино-Михайловском…]]></content>
     </entry>
 </feed>
