@@ -2,15 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.orthodoxy.lt/novosti</id>
     <title>Литовская Православная Церковь</title>
-    <updated>2026-12-24T03:07:04.020Z</updated>
+    <updated>2026-12-24T11:19:12.402Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.orthodoxy.lt/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Посещение приюта для бездомных]]></title>
+        <id>https://www.orthodoxy.lt/novosti/poseshhenie-priiuta-dlia-bezdomnix</id>
+        <link href="https://www.orthodoxy.lt/novosti/poseshhenie-priiuta-dlia-bezdomnix"/>
+        <updated>2026-12-24T11:19:11.853Z</updated>
+        <content type="html"><![CDATA[23 декабря председатель отдела Литовской Православной Церкви по социальному служению иерей Владислав Дракшас совместно со старшей сестрой сестричества преподобной Харитины Литовской Людмилой Калошиной и волонтером Марией…]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Архиерейское богослужение в Марие-Магдалининском монастыре]]></title>
         <id>https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-marie-magdalininskom-monastire-2</id>
         <link href="https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-marie-magdalininskom-monastire-2"/>
         <updated>2026-12-23T22:46:25.644Z</updated>
         <content type="html"><![CDATA[23 декабря, в день памяти святителя Иоасафа Белгородского, митрополит Виленский и Литовский Иннокентий совершил Божественную литургию в женском Марие-Магдалининском монастыре города Вильнюса.]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[В Свято-Духовом монастыре состоялось Всеобщее собрание Литовской Православной Церкви]]></title>
+        <id>https://www.orthodoxy.lt/novosti/v-sviato-duxovom-monastire-sostoialos-vseobshhee-sobranie-litovskoi-pravoslavnoi-cerkvi</id>
+        <link href="https://www.orthodoxy.lt/novosti/v-sviato-duxovom-monastire-sostoialos-vseobshhee-sobranie-litovskoi-pravoslavnoi-cerkvi"/>
+        <updated>2026-12-24T11:19:11.855Z</updated>
+        <content type="html"><![CDATA[В Свято-Духовом монастыре г. Вильнюса состоялось ежегодное Всеобщее собрание Литовской Православной Церкви под председательством митрополита Виленского и Литовского Иннокентия.]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Соборная Литургия в Свято-Духовом монастыре]]></title>
@@ -74,19 +88,5 @@
         <link href="https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-marie-magdalininskom-monastire"/>
         <updated>2026-12-17T18:18:05.037Z</updated>
         <content type="html"><![CDATA[17 декабря, в день памяти святых великомученицы Варвары и мученицы Иулиании Илиопольских, митрополит Виленский и Литовский Иннокентий совершил Божественную литургию в женском Марие-Магдалининском монастыре города…]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Новый диакон в Романовском храме]]></title>
-        <id>https://www.orthodoxy.lt/novosti/novii-diakon-v-romanovskom-xrame</id>
-        <link href="https://www.orthodoxy.lt/novosti/novii-diakon-v-romanovskom-xrame"/>
-        <updated>2026-12-16T05:50:09.561Z</updated>
-        <content type="html"><![CDATA[13 декабря, в воскресенье, в Константино-Михайловском (Романовском) храме города Вильнюса митрополит Виленский и Литовский Иннокентий совершил хиротонию во диакона чтеца Михаила Молочко.]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Приходские собрания храмов Литовской Православной Церкви]]></title>
-        <id>https://www.orthodoxy.lt/novosti/prixodskie-sobraniia-xramov-litovskoi-pravoslavnoi-cerkvi</id>
-        <link href="https://www.orthodoxy.lt/novosti/prixodskie-sobraniia-xramov-litovskoi-pravoslavnoi-cerkvi"/>
-        <updated>2026-12-15T11:18:58.836Z</updated>
-        <content type="html"><![CDATA[В приходах Литовской Православной Церкви в эти дни проходят приходские собрания, являющиеся этапом подготовки к ежегодному общему собранию ЛПЦ, которое состоится в конце декабря в Вильнюсе, в Свято-Духовом монастыре.]]></content>
     </entry>
 </feed>
