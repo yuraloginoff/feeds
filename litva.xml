@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.orthodoxy.lt/novosti</id>
     <title>Литовская Православная Церковь</title>
-    <updated>2026-12-26T17:58:56.710Z</updated>
+    <updated>2026-12-26T21:41:07.250Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.orthodoxy.lt/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Хиротесия во чтецов в Никольском храме Вильнюса]]></title>
+        <id>https://www.orthodoxy.lt/novosti/xirotesiia-vo-chtecov-v-nikolskom-xrame-vilniusa-2</id>
+        <link href="https://www.orthodoxy.lt/novosti/xirotesiia-vo-chtecov-v-nikolskom-xrame-vilniusa-2"/>
+        <updated>2026-12-26T21:41:06.611Z</updated>
+        <content type="html"><![CDATA[26 декабря, в субботу, в Никольском храме города Вильнюса за Божественной литургией состоялась хиротесия во чтецов учащихся Богословских курсов Александра Гаврилова и Владимира Комкина.]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Посещение приюта для бездомных]]></title>
         <id>https://www.orthodoxy.lt/novosti/poseshhenie-priiuta-dlia-bezdomnix</id>
@@ -81,12 +88,5 @@
         <link href="https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-znamenskom-xrame"/>
         <updated>2026-12-17T18:18:05.037Z</updated>
         <content type="html"><![CDATA[17 декабря, в день памяти святых великомученицы Варвары и мученицы Иулиании, епископ Тракайский Амвросий совершил Божественную литургию в Знаменском храме города Вильнюса.]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Архиерейское богослужение в Марие-Магдалининском монастыре]]></title>
-        <id>https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-marie-magdalininskom-monastire</id>
-        <link href="https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-marie-magdalininskom-monastire"/>
-        <updated>2026-12-17T18:18:05.037Z</updated>
-        <content type="html"><![CDATA[17 декабря, в день памяти святых великомученицы Варвары и мученицы Иулиании Илиопольских, митрополит Виленский и Литовский Иннокентий совершил Божественную литургию в женском Марие-Магдалининском монастыре города…]]></content>
     </entry>
 </feed>
