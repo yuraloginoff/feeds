@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.orthodoxy.lt/novosti</id>
     <title>Литовская Православная Церковь</title>
-    <updated>2026-12-27T08:34:34.284Z</updated>
+    <updated>2026-12-27T15:59:27.781Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.orthodoxy.lt/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[АНОНС: Рождественский концерт в Пречистенском соборе 8 января 2027]]></title>
+        <id>https://www.orthodoxy.lt/novosti/anons-rozdestvenskii-koncert-v-prechistenskom-sobore-8-ianvaria-2027</id>
+        <link href="https://www.orthodoxy.lt/novosti/anons-rozdestvenskii-koncert-v-prechistenskom-sobore-8-ianvaria-2027"/>
+        <updated>2026-12-27T15:59:27.239Z</updated>
+        <content type="html"><![CDATA[8 января в Пречистенском кафедральном соборе Вильнюса состоится Рождественский святочный концерт с участием хоровых коллективов Виленского городского благочиния.]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Хиротесия во чтецов в Никольском храме Вильнюса]]></title>
         <id>https://www.orthodoxy.lt/novosti/xirotesiia-vo-chtecov-v-nikolskom-xrame-vilniusa-2</id>
@@ -81,12 +88,5 @@
         <link href="https://www.orthodoxy.lt/novosti/socialnoe-sluzenie-v-vilniuse-visaginase-i-rokishkise"/>
         <updated>2026-12-17T18:18:05.036Z</updated>
         <content type="html"><![CDATA[В четверг, 17 декабря, протоиерей Руслан Ломако и иерей Олег Шляхтенко вместе с сестрами милосердия Сестричества преподобной Харитины Литовской Антониной Чепкасовой и Верой Арлаускене посетили пансионат для пожилых людей…]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Архиерейское богослужение в Знаменском храме]]></title>
-        <id>https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-znamenskom-xrame</id>
-        <link href="https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-znamenskom-xrame"/>
-        <updated>2026-12-17T18:18:05.037Z</updated>
-        <content type="html"><![CDATA[17 декабря, в день памяти святых великомученицы Варвары и мученицы Иулиании, епископ Тракайский Амвросий совершил Божественную литургию в Знаменском храме города Вильнюса.]]></content>
     </entry>
 </feed>
