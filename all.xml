@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://yuraloginoff.github.io/feeds/all.xml</id>
     <title>Combined feed</title>
-    <updated>2026-12-29T02:18:00.909Z</updated>
+    <updated>2026-12-29T10:42:26.696Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
+    <entry>
+        <title type="html"><![CDATA[Социальное служение в Паневежисе и Вильнюсе (Литовская Православная Церковь)]]></title>
+        <id>https://www.orthodoxy.lt/novosti/socialnoe-sluzenie-v-panevezise-i-vilniuse</id>
+        <link href="https://www.orthodoxy.lt/novosti/socialnoe-sluzenie-v-panevezise-i-vilniuse"/>
+        <updated>2026-12-29T10:42:26.222Z</updated>
+        <content type="html"><![CDATA[В понедельник, 28 декабря, настоятель Паневежского православного прихода Воскресения Христова священник Алексий Шальчюнас вместе с прихожанкой Ириной Носовой посетил расположенный в Паневежисе Дом социальных услуг…]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[АНОНС: Рождественский концерт в Пречистенском соборе 8 января 2027 (Литовская Православная Церковь)]]></title>
         <id>https://www.orthodoxy.lt/novosti/anons-rozdestvenskii-koncert-v-prechistenskom-sobore-8-ianvaria-2027</id>
@@ -80,12 +87,5 @@
         <link href="https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-pokrovo-nikolskom-xrame"/>
         <updated>2026-12-20T18:13:59.441Z</updated>
         <content type="html"><![CDATA[19 декабря 2026 года, в день памяти святителя Николая, архиепископа Мирликийского, чудотворца, митрополит Виленский и Литовский Иннокентий возглавил Божественную литургию престольного праздника в Покрово-Никольском храме…]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Социальное служение в Вильнюсе, Висагинасе и Рокишкисе (Литовская Православная Церковь)]]></title>
-        <id>https://www.orthodoxy.lt/novosti/socialnoe-sluzenie-v-vilniuse-visaginase-i-rokishkise</id>
-        <link href="https://www.orthodoxy.lt/novosti/socialnoe-sluzenie-v-vilniuse-visaginase-i-rokishkise"/>
-        <updated>2026-12-17T18:18:05.036Z</updated>
-        <content type="html"><![CDATA[В четверг, 17 декабря, протоиерей Руслан Ломако и иерей Олег Шляхтенко вместе с сестрами милосердия Сестричества преподобной Харитины Литовской Антониной Чепкасовой и Верой Арлаускене посетили пансионат для пожилых людей…]]></content>
     </entry>
 </feed>
