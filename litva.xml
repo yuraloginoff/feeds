@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.orthodoxy.lt/novosti</id>
     <title>Литовская Православная Церковь</title>
-    <updated>2026-12-30T15:56:58.133Z</updated>
+    <updated>2026-12-30T21:58:09.724Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.orthodoxy.lt/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Рождественские визиты милосердия в Вильнюсе и Клайпеде]]></title>
+        <id>https://www.orthodoxy.lt/novosti/rozdestvenskie-viziti-miloserdiia-v-vilniuse-i-klaipede</id>
+        <link href="https://www.orthodoxy.lt/novosti/rozdestvenskie-viziti-miloserdiia-v-vilniuse-i-klaipede"/>
+        <updated>2026-12-30T21:58:09.199Z</updated>
+        <content type="html"><![CDATA[В среду, 30 декабря, старшая сестра сестричества преподобной Харитины Литовской Людмила Калошина и доброволец Вильнюсского городского благочиния Сергей Олехнович с праздничным визитом посетили администрацию детского дома…]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Социальное служение в Паневежисе и Вильнюсе]]></title>
         <id>https://www.orthodoxy.lt/novosti/socialnoe-sluzenie-v-panevezise-i-vilniuse</id>
@@ -81,12 +88,5 @@
         <link href="https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-nikolskom-xrame-vilniusa"/>
         <updated>2026-12-20T13:10:03.726Z</updated>
         <content type="html"><![CDATA[19 декабря 2026 года, в день памяти святителя Николая, архиепископа Мир Ликийских, Чудотворца, в Никольском храме г. Вильнюса была совершена Божественная литургия престольного праздника.]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Престольный праздник в Покрово-Никольском храме]]></title>
-        <id>https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-pokrovo-nikolskom-xrame</id>
-        <link href="https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-pokrovo-nikolskom-xrame"/>
-        <updated>2026-12-20T18:13:59.441Z</updated>
-        <content type="html"><![CDATA[19 декабря 2026 года, в день памяти святителя Николая, архиепископа Мирликийского, чудотворца, митрополит Виленский и Литовский Иннокентий возглавил Божественную литургию престольного праздника в Покрово-Никольском храме…]]></content>
     </entry>
 </feed>
