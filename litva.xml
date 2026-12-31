@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.orthodoxy.lt/novosti</id>
     <title>Литовская Православная Церковь</title>
-    <updated>2026-12-31T10:29:32.156Z</updated>
+    <updated>2026-12-31T18:34:56.431Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.orthodoxy.lt/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Новогодний молебен в Свято-Духовом монастыре]]></title>
+        <id>https://www.orthodoxy.lt/novosti/novogodnii-moleben-v-sviato-duxovom-monastire</id>
+        <link href="https://www.orthodoxy.lt/novosti/novogodnii-moleben-v-sviato-duxovom-monastire"/>
+        <updated>2026-12-31T18:34:55.917Z</updated>
+        <content type="html"><![CDATA[Вечером 31 декабря, после вечернего богослужения, в Свято-Духовом мужском монастыре г. Вильнюса был совершён новогодний молебен. Богослужение возглавил митрополит Виленский и Литовский Иннокентий.]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Рождественские визиты милосердия в Вильнюсе и Клайпеде]]></title>
         <id>https://www.orthodoxy.lt/novosti/rozdestvenskie-viziti-miloserdiia-v-vilniuse-i-klaipede</id>
@@ -81,12 +88,5 @@
         <link href="https://www.orthodoxy.lt/novosti/arxiereiskoe-bogosluzenie-v-klaipede"/>
         <updated>2026-12-22T01:16:53.592Z</updated>
         <content type="html"><![CDATA[20 декабря, в Неделю 29-ю по Пятидесятнице, день памяти святителя Амвросия, епископа Медиоланского, митрополит Виленский и Литовский Иннокентий совершил Божественную литургию в храме Всех русских святых города Клайпеды.]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Престольный праздник в Никольском храме Вильнюса]]></title>
-        <id>https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-nikolskom-xrame-vilniusa</id>
-        <link href="https://www.orthodoxy.lt/novosti/prestolnii-prazdnik-v-nikolskom-xrame-vilniusa"/>
-        <updated>2026-12-20T13:10:03.726Z</updated>
-        <content type="html"><![CDATA[19 декабря 2026 года, в день памяти святителя Николая, архиепископа Мир Ликийских, Чудотворца, в Никольском храме г. Вильнюса была совершена Божественная литургия престольного праздника.]]></content>
     </entry>
 </feed>
